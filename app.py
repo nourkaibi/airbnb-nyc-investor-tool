@@ -9,7 +9,7 @@ st.set_page_config(page_title="Airbnb Investor Tool", layout="wide")
 # -----------------------------
 # LOAD FILES
 # -----------------------------
-model = joblib.load("best_airbnb_model.pkl")
+model = joblib.load("best_airbnb_model_compressed.pkl")
 feature_columns = joblib.load("model_features.pkl")
 data = pd.read_csv("cleaned_airbnb_data.csv")
 
